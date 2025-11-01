@@ -1,0 +1,14 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Service B" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="src.main.java.com.example.serviceb.Main" />
+    <module name="IJPL-216039" />
+    <option name="ALLOW_PARALLEL_RUNS" value="true" />
+    <option name="SHOW_IN_SERVICES_TOOL_WINDOW" value="true" />
+    <envs>
+      <env name="SERVICEB_FAIL" value="true" />
+    </envs>
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

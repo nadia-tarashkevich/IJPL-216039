@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Service A" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="src.main.java.com.example.servicea.Main" />
+    <module name="IJPL-216039" />
+    <option name="ALLOW_PARALLEL_RUNS" value="true" />
+    <option name="SHOW_IN_SERVICES_TOOL_WINDOW" value="true" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
